@@ -1,6 +1,6 @@
 # 尤里的复仇国家与单位 MOD
 
-`index.ts` 导出 `expansion` 和地图来源，标识 `ww:yr`，依赖 `ww:ra2` 与 `ww:yr-mechanics`。`simulation.json` 对单位、武器、玩法等进行增量覆盖。`maps/index.json` 保留世仇、酷热干旱、城市商业区。正文从本地复制 `maps/<hash>.json.gz`，画面资源由 `assets/yr` 提供。
+`index.ts` 导出 `expansion` 和地图来源，标识 `ww:yr`，依赖 `ww:ra2` 与 `ww:yr-mechanics`。`simulation.json` 对单位、武器、玩法等进行增量覆盖。`maps/index.json` 保留世仇、酷热干旱、城市商业区。工作区从私有 `assets/yr/logic` 读取地图正文，画面资源由 `assets/yr` 提供。
 
 在父目录执行 `npm run simulate -- yr bldfeud 600`。新增补丁应声明预期的被覆盖层，勿直接更改原版已有值。只迁移本库不能组成完整版本。
 
