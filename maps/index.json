@@ -1,0 +1,76 @@
+[
+  {
+    "origin": "mix",
+    "path": "bf66f8ea4ca023cc53361adfb8af2a86d3c3875e4a0675a1b675e88c45ccf8f0.json.gz",
+    "name": "bldfeud",
+    "title": "世仇",
+    "hash": "bf66f8ea4ca023cc53361adfb8af2a86d3c3875e4a0675a1b675e88c45ccf8f0",
+    "theater": "temperate",
+    "width": 60,
+    "height": 52,
+    "players": 2,
+    "ore": 452,
+    "structures": 11,
+    "warnings": [],
+    "status": "standard",
+    "mapMod": "yr",
+    "modes": [
+      "standard"
+    ],
+    "modeTags": [],
+    "triggerCount": 0,
+    "ambientOnly": true,
+    "sourcePack": "ww:yr",
+    "checksum": "14622bafd557088d3b075f9d0e50b3970134897cc159e142a10998d5b03e9e54"
+  },
+  {
+    "origin": "mix",
+    "path": "2c922ac63feecfbab9266025fc1dd116f8baa9a142b696e8c5fecd1e412808ea.json.gz",
+    "name": "dryheat",
+    "title": "酷热干旱",
+    "hash": "2c922ac63feecfbab9266025fc1dd116f8baa9a142b696e8c5fecd1e412808ea",
+    "theater": "desert",
+    "width": 60,
+    "height": 62,
+    "players": 4,
+    "ore": 648,
+    "structures": 4,
+    "warnings": [],
+    "status": "standard",
+    "mapMod": "yr",
+    "modes": [
+      "standard"
+    ],
+    "modeTags": [
+      "teamgame"
+    ],
+    "triggerCount": 0,
+    "ambientOnly": true,
+    "sourcePack": "ww:yr",
+    "checksum": "ef75ea912525d0c70c1d3b56e54f4b9550880b5bdcb6f877efe908bdd8bcb3c7"
+  },
+  {
+    "origin": "mix",
+    "path": "427bf97cbecdc4c79a69c06344f25c7c2e57257948c3e5fd28549f5eceaf0e8d.json.gz",
+    "name": "downtown",
+    "title": "城市商业区",
+    "hash": "427bf97cbecdc4c79a69c06344f25c7c2e57257948c3e5fd28549f5eceaf0e8d",
+    "theater": "newurban",
+    "width": 80,
+    "height": 95,
+    "players": 4,
+    "ore": 566,
+    "structures": 225,
+    "warnings": [],
+    "status": "standard",
+    "mapMod": "yr",
+    "modes": [
+      "standard"
+    ],
+    "modeTags": [],
+    "triggerCount": 0,
+    "ambientOnly": true,
+    "sourcePack": "ww:yr",
+    "checksum": "6d2498ec5d2de44438994917fc1596febe5d99f8ec2cf157fb7c92576037f798"
+  }
+]
