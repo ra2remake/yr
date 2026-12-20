@@ -2428,6 +2428,7 @@
           "stealth",
           "submerged",
           "dive",
+          "surface-on-fire",
           "bombable"
         ],
         "windup": 0
@@ -2529,7 +2530,7 @@
         "cost": 1750,
         "armor": "light",
         "sight": 9,
-        "speed": 2400,
+        "speed": 1920,
         "movement": "air",
         "immune": true,
         "weapons": [
@@ -2718,7 +2719,7 @@
         "cost": 0,
         "armor": "light",
         "sight": 1,
-        "speed": 2560,
+        "speed": 1152,
         "movement": "air",
         "immune": true,
         "weapons": [
@@ -2729,7 +2730,8 @@
         "rateDown": 0,
         "tags": [
           "psi-immune",
-          "bombable"
+          "bombable",
+          "strike-plane"
         ],
         "windup": 0
       }
@@ -2834,7 +2836,8 @@
         "tags": [
           "insignificant",
           "tech-site",
-          "bombable"
+          "bombable",
+          "psi-immune"
         ],
         "windup": 0
       }
@@ -3205,7 +3208,8 @@
         "rateDown": 0,
         "tags": [
           "discount",
-          "bombable"
+          "bombable",
+          "psi-immune"
         ],
         "windup": 0
       }
@@ -3256,7 +3260,8 @@
         "tags": [
           "spyable",
           "bombable",
-          "superweapon"
+          "superweapon",
+          "psi-immune"
         ],
         "windup": 0
       }
@@ -3283,7 +3288,8 @@
           "laboratory",
           "insignificant",
           "tech-site",
-          "bombable"
+          "bombable",
+          "psi-immune"
         ],
         "windup": 0
       }
@@ -3309,7 +3315,8 @@
         "tags": [
           "spyable",
           "bombable",
-          "superweapon"
+          "superweapon",
+          "psi-immune"
         ],
         "windup": 0
       }
@@ -4387,7 +4394,8 @@
         "rateDown": 0,
         "tags": [
           "open",
-          "bombable"
+          "bombable",
+          "psi-immune"
         ],
         "windup": 0
       }
@@ -4640,7 +4648,8 @@
         "tags": [
           "insignificant",
           "tech-site",
-          "bombable"
+          "bombable",
+          "psi-immune"
         ],
         "windup": 0
       }
@@ -8741,8 +8750,9 @@
           "elitePlanes": 4,
           "recharge": 100,
           "eliteRecharge": 50,
-          "arrival": 42,
-          "spacing": 3
+          "arrival": 140,
+          "spacing": 3,
+          "aircraft": "bpln"
         },
         "charge": 900,
         "range": 5,
@@ -11918,7 +11928,7 @@
         "eliteStages": [],
         "eliteAntiAir": [],
         "antiAir": [],
-        "ammo": 1,
+        "ammo": 2,
         "reload": 270,
         "grants": []
       }
@@ -21901,9 +21911,9 @@
           "none": 200,
           "flak": 200,
           "plate": 100,
-          "light": 50,
-          "medium": 50,
-          "heavy": 50,
+          "light": 100,
+          "medium": 100,
+          "heavy": 100,
           "wood": 1,
           "steel": 1,
           "concrete": 1,
@@ -21965,7 +21975,7 @@
       ],
       "value": {
         "effect": "damage",
-        "damage": 750,
+        "damage": 375,
         "rof": 10,
         "range": 102400,
         "mode": "damage",
@@ -22015,9 +22025,9 @@
           "none": 200,
           "flak": 200,
           "plate": 100,
-          "light": 50,
-          "medium": 50,
-          "heavy": 50,
+          "light": 100,
+          "medium": 100,
+          "heavy": 100,
           "wood": 1,
           "steel": 1,
           "concrete": 1,
@@ -23490,7 +23500,7 @@
         "rof": 120,
         "range": 179200,
         "mode": "damage",
-        "speed": 6400,
+        "speed": 3200,
         "unlimited": false,
         "radius": 12800,
         "edgePercent": 80,
@@ -23525,10 +23535,10 @@
       "value": {
         "effect": "damage",
         "damage": 200,
-        "rof": 50,
+        "rof": 308,
         "range": 512000,
         "mode": "damage",
-        "speed": 12800,
+        "speed": 960,
         "unlimited": false,
         "radius": 38400,
         "edgePercent": 25,
@@ -23551,7 +23561,8 @@
         "burst": 2,
         "delay": 3,
         "minimum": 204800,
-        "homing": false
+        "homing": false,
+        "windup": 50
       }
     },
     {
@@ -23566,7 +23577,7 @@
         "rof": 120,
         "range": 179200,
         "mode": "damage",
-        "speed": 4608,
+        "speed": 2304,
         "unlimited": false,
         "radius": 12800,
         "edgePercent": 80,
@@ -23601,10 +23612,10 @@
       "value": {
         "effect": "damage",
         "damage": 250,
-        "rof": 50,
+        "rof": 308,
         "range": 512000,
         "mode": "damage",
-        "speed": 12800,
+        "speed": 960,
         "unlimited": false,
         "radius": 76800,
         "edgePercent": 50,
@@ -23627,7 +23638,8 @@
         "burst": 2,
         "delay": 3,
         "minimum": 204800,
-        "homing": false
+        "homing": false,
+        "windup": 50
       }
     },
     {
@@ -23904,7 +23916,7 @@
       ],
       "value": {
         "effect": "damage",
-        "damage": 400,
+        "damage": 200,
         "rof": 10,
         "range": 230400,
         "mode": "damage",
