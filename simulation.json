@@ -81,7 +81,8 @@
         "uncrushable",
         "psi-immune",
         "pulse-immune",
-        "bombable"
+        "bombable",
+        "global-creation"
       ],
       "replaces": "*"
     },
@@ -112,7 +113,7 @@
         "tany",
         "speed"
       ],
-      "value": 960,
+      "value": 1500,
       "replaces": "*"
     },
     {
@@ -137,7 +138,8 @@
         "selfheal",
         "uncrushable",
         "psi-immune",
-        "bombable"
+        "bombable",
+        "global-creation"
       ],
       "replaces": "*"
     },
@@ -198,7 +200,7 @@
         "ltnk",
         "speed"
       ],
-      "value": 1120,
+      "value": 2670,
       "replaces": "*"
     },
     {
@@ -240,7 +242,7 @@
         "dmisl",
         "speed"
       ],
-      "value": 2880,
+      "value": 4600,
       "replaces": "*"
     },
     {
@@ -317,7 +319,8 @@
         "radar",
         "spyable",
         "detect-disguise",
-        "bombable"
+        "bombable",
+        "sensor-array"
       ],
       "replaces": "*"
     },
@@ -1569,7 +1572,7 @@
         "cost": 500,
         "armor": "none",
         "sight": 4,
-        "speed": 640,
+        "speed": 1000,
         "movement": "foot",
         "immune": false,
         "weapons": [],
@@ -1594,7 +1597,7 @@
         "cost": 400,
         "armor": "none",
         "sight": 6,
-        "speed": 480,
+        "speed": 700,
         "movement": "foot",
         "immune": false,
         "weapons": [
@@ -1623,7 +1626,7 @@
         "cost": 200,
         "armor": "none",
         "sight": 9,
-        "speed": 640,
+        "speed": 1000,
         "movement": "foot",
         "immune": false,
         "weapons": [
@@ -1651,7 +1654,7 @@
         "cost": 1500,
         "armor": "flak",
         "sight": 9,
-        "speed": 800,
+        "speed": 1200,
         "movement": "foot",
         "immune": true,
         "weapons": [
@@ -1664,7 +1667,8 @@
           "selfheal",
           "uncrushable",
           "psi-immune",
-          "bombable"
+          "bombable",
+          "global-creation"
         ],
         "windup": 3
       }
@@ -1680,7 +1684,7 @@
         "cost": 500,
         "armor": "plate",
         "sight": 8,
-        "speed": 960,
+        "speed": 1500,
         "movement": "foot",
         "immune": true,
         "weapons": [
@@ -1694,7 +1698,8 @@
           "selfheal",
           "uncrushable",
           "psi-immune",
-          "bombable"
+          "bombable",
+          "default-area-guard"
         ],
         "windup": 6
       }
@@ -1710,7 +1715,7 @@
         "cost": 700,
         "armor": "none",
         "sight": 9,
-        "speed": 640,
+        "speed": 1000,
         "movement": "foot",
         "immune": false,
         "weapons": [
@@ -1736,7 +1741,7 @@
         "cost": 10,
         "armor": "plate",
         "sight": 2,
-        "speed": 960,
+        "speed": 1500,
         "movement": "foot",
         "immune": false,
         "weapons": [
@@ -1763,7 +1768,7 @@
         "cost": 10,
         "armor": "plate",
         "sight": 2,
-        "speed": 960,
+        "speed": 1500,
         "movement": "foot",
         "immune": false,
         "weapons": [
@@ -1790,7 +1795,7 @@
         "cost": 10,
         "armor": "plate",
         "sight": 2,
-        "speed": 960,
+        "speed": 1500,
         "movement": "foot",
         "immune": false,
         "weapons": [
@@ -1817,7 +1822,7 @@
         "cost": 10,
         "armor": "none",
         "sight": 2,
-        "speed": 960,
+        "speed": 1500,
         "movement": "foot",
         "immune": false,
         "weapons": [],
@@ -1826,7 +1831,8 @@
         "rateDown": 0,
         "tags": [
           "uncrushable",
-          "bombable"
+          "bombable",
+          "mutation-lethal"
         ],
         "windup": 5
       }
@@ -1842,7 +1848,7 @@
         "cost": 10,
         "armor": "none",
         "sight": 2,
-        "speed": 640,
+        "speed": 1000,
         "movement": "foot",
         "immune": false,
         "weapons": [],
@@ -1867,7 +1873,7 @@
         "cost": 100,
         "armor": "plate",
         "sight": 6,
-        "speed": 480,
+        "speed": 700,
         "movement": "foot",
         "immune": true,
         "weapons": [
@@ -1879,7 +1885,8 @@
         "tags": [
           "selfheal",
           "psi-immune",
-          "bombable"
+          "bombable",
+          "default-area-guard"
         ],
         "windup": 2
       }
@@ -1895,7 +1902,7 @@
         "cost": 10,
         "armor": "none",
         "sight": 2,
-        "speed": 640,
+        "speed": 1000,
         "movement": "foot",
         "immune": false,
         "weapons": [],
@@ -1920,7 +1927,7 @@
         "cost": 600,
         "armor": "none",
         "sight": 8,
-        "speed": 1440,
+        "speed": 3000,
         "movement": "air",
         "immune": true,
         "weapons": [
@@ -1946,7 +1953,7 @@
         "cost": 2700,
         "armor": "plate",
         "sight": 5,
-        "speed": 1280,
+        "speed": 2000,
         "movement": "foot",
         "immune": true,
         "weapons": [
@@ -1960,7 +1967,10 @@
           "organic",
           "uncrushable",
           "psi-immune",
-          "bombable"
+          "bombable",
+          "parasite-immune",
+          "default-area-guard",
+          "mutation-lethal"
         ],
         "windup": 5
       }
@@ -1976,7 +1986,7 @@
         "cost": 1000,
         "armor": "light",
         "sight": 5,
-        "speed": 1280,
+        "speed": 2000,
         "movement": "float",
         "immune": true,
         "weapons": [
@@ -1990,7 +2000,10 @@
           "organic",
           "uncrushable",
           "psi-immune",
-          "bombable"
+          "bombable",
+          "parasite-immune",
+          "default-area-guard",
+          "mutation-lethal"
         ],
         "windup": 5
       }
@@ -2006,7 +2019,7 @@
         "cost": 10,
         "armor": "none",
         "sight": 5,
-        "speed": 480,
+        "speed": 700,
         "movement": "foot",
         "immune": true,
         "weapons": [
@@ -2035,7 +2048,7 @@
         "cost": 10,
         "armor": "none",
         "sight": 2,
-        "speed": 640,
+        "speed": 1000,
         "movement": "foot",
         "immune": false,
         "weapons": [],
@@ -2060,7 +2073,7 @@
         "cost": 200,
         "armor": "none",
         "sight": 9,
-        "speed": 1280,
+        "speed": 2000,
         "movement": "foot",
         "immune": true,
         "weapons": [
@@ -2075,7 +2088,8 @@
           "mutation-lethal",
           "detect-disguise",
           "psi-immune",
-          "bombable"
+          "bombable",
+          "default-area-guard"
         ],
         "windup": 6
       }
@@ -2091,7 +2105,7 @@
         "cost": 200,
         "armor": "none",
         "sight": 9,
-        "speed": 1280,
+        "speed": 2000,
         "movement": "foot",
         "immune": true,
         "weapons": [
@@ -2106,7 +2120,8 @@
           "mutation-lethal",
           "detect-disguise",
           "psi-immune",
-          "bombable"
+          "bombable",
+          "default-area-guard"
         ],
         "windup": 6
       }
@@ -2122,7 +2137,7 @@
         "cost": 900,
         "armor": "heavy",
         "sight": 6,
-        "speed": 960,
+        "speed": 1500,
         "movement": "hover",
         "immune": false,
         "weapons": [],
@@ -2150,7 +2165,7 @@
         "cost": 3000,
         "armor": "heavy",
         "sight": 8,
-        "speed": 640,
+        "speed": 1571,
         "movement": "track",
         "immune": false,
         "weapons": [],
@@ -2177,7 +2192,7 @@
         "cost": 1750,
         "armor": "medium",
         "sight": 4,
-        "speed": 480,
+        "speed": 1099,
         "movement": "track",
         "immune": true,
         "weapons": [
@@ -2196,7 +2211,9 @@
           "selfheal",
           "slave-mine",
           "psi-immune",
-          "bombable"
+          "bombable",
+          "parasite-immune",
+          "resource-destination"
         ],
         "windup": 0
       }
@@ -2212,8 +2229,8 @@
         "cost": 0,
         "armor": "light",
         "sight": 8,
-        "speed": 1280,
-        "movement": "track",
+        "speed": 3141,
+        "movement": "wheel",
         "immune": false,
         "weapons": [],
         "thresholds": [],
@@ -2237,8 +2254,8 @@
         "cost": 600,
         "armor": "light",
         "sight": 10,
-        "speed": 960,
-        "movement": "track",
+        "speed": 2356,
+        "movement": "wheel",
         "immune": false,
         "weapons": [
           "gun:aggattling",
@@ -2258,7 +2275,12 @@
           "opportunity",
           "bombable"
         ],
-        "windup": 0
+        "windup": 0,
+        "eliteThresholds": [
+          100,
+          200,
+          300
+        ]
       }
     },
     {
@@ -2272,7 +2294,7 @@
         "cost": 2000,
         "armor": "heavy",
         "sight": 6,
-        "speed": 640,
+        "speed": 1571,
         "movement": "track",
         "immune": false,
         "weapons": [
@@ -2303,8 +2325,8 @@
         "cost": 1000,
         "armor": "light",
         "sight": 10,
-        "speed": 800,
-        "movement": "track",
+        "speed": 1885,
+        "movement": "wheel",
         "immune": false,
         "weapons": [
           "gun:magneticbeam"
@@ -2333,8 +2355,8 @@
         "cost": 1000,
         "armor": "light",
         "sight": 6,
-        "speed": 1280,
-        "movement": "track",
+        "speed": 3141,
+        "movement": "wheel",
         "immune": true,
         "weapons": [
           "gun:chaosattack"
@@ -2347,7 +2369,8 @@
           "radproof",
           "deployable",
           "psi-immune",
-          "bombable"
+          "bombable",
+          "default-area-guard"
         ],
         "windup": 0
       }
@@ -2363,8 +2386,8 @@
         "cost": 0,
         "armor": "light",
         "sight": 8,
-        "speed": 1280,
-        "movement": "track",
+        "speed": 3141,
+        "movement": "wheel",
         "immune": false,
         "weapons": [],
         "thresholds": [],
@@ -2389,8 +2412,8 @@
         "cost": 0,
         "armor": "light",
         "sight": 8,
-        "speed": 1280,
-        "movement": "track",
+        "speed": 3141,
+        "movement": "wheel",
         "immune": false,
         "weapons": [],
         "thresholds": [],
@@ -2414,7 +2437,7 @@
         "cost": 2000,
         "armor": "heavy",
         "sight": 8,
-        "speed": 800,
+        "speed": 1885,
         "movement": "float",
         "immune": false,
         "weapons": [
@@ -2428,8 +2451,8 @@
           "stealth",
           "submerged",
           "dive",
-          "surface-on-fire",
-          "bombable"
+          "bombable",
+          "sensors"
         ],
         "windup": 0
       }
@@ -2445,7 +2468,7 @@
         "cost": 1100,
         "armor": "light",
         "sight": 7,
-        "speed": 1920,
+        "speed": 3000,
         "movement": "air",
         "immune": true,
         "weapons": [
@@ -2475,8 +2498,8 @@
         "cost": 0,
         "armor": "light",
         "sight": 8,
-        "speed": 1280,
-        "movement": "track",
+        "speed": 3141,
+        "movement": "wheel",
         "immune": false,
         "weapons": [],
         "thresholds": [],
@@ -2500,8 +2523,8 @@
         "cost": 1750,
         "armor": "heavy",
         "sight": 9,
-        "speed": 640,
-        "movement": "track",
+        "speed": 1571,
+        "movement": "wheel",
         "immune": true,
         "weapons": [
           "gun:multiplemindcontroltank"
@@ -2530,7 +2553,7 @@
         "cost": 1750,
         "armor": "light",
         "sight": 9,
-        "speed": 1920,
+        "speed": 1600,
         "movement": "air",
         "immune": true,
         "weapons": [
@@ -2545,7 +2568,8 @@
           "turret",
           "opportunity",
           "selfheal",
-          "bombable"
+          "bombable",
+          "global-creation"
         ],
         "windup": 0
       }
@@ -2561,7 +2585,7 @@
         "cost": 600,
         "armor": "heavy",
         "sight": 6,
-        "speed": 1600,
+        "speed": 2500,
         "movement": "hover",
         "immune": true,
         "weapons": [
@@ -2593,8 +2617,8 @@
         "cost": 0,
         "armor": "light",
         "sight": 8,
-        "speed": 1280,
-        "movement": "track",
+        "speed": 3141,
+        "movement": "wheel",
         "immune": false,
         "weapons": [],
         "thresholds": [],
@@ -2618,8 +2642,8 @@
         "cost": 0,
         "armor": "light",
         "sight": 8,
-        "speed": 1280,
-        "movement": "track",
+        "speed": 3141,
+        "movement": "wheel",
         "immune": false,
         "weapons": [],
         "thresholds": [],
@@ -2643,8 +2667,8 @@
         "cost": 0,
         "armor": "light",
         "sight": 8,
-        "speed": 1280,
-        "movement": "track",
+        "speed": 3141,
+        "movement": "wheel",
         "immune": false,
         "weapons": [],
         "thresholds": [],
@@ -2668,8 +2692,8 @@
         "cost": 0,
         "armor": "light",
         "sight": 8,
-        "speed": 1280,
-        "movement": "track",
+        "speed": 3141,
+        "movement": "wheel",
         "immune": false,
         "weapons": [],
         "thresholds": [],
@@ -2693,8 +2717,8 @@
         "cost": 0,
         "armor": "light",
         "sight": 8,
-        "speed": 1280,
-        "movement": "track",
+        "speed": 3141,
+        "movement": "wheel",
         "immune": true,
         "weapons": [],
         "thresholds": [],
@@ -2718,8 +2742,8 @@
         "hp": 200,
         "cost": 0,
         "armor": "light",
-        "sight": 1,
-        "speed": 1152,
+        "sight": 0,
+        "speed": 4000,
         "movement": "air",
         "immune": true,
         "weapons": [
@@ -2731,7 +2755,8 @@
         "tags": [
           "psi-immune",
           "bombable",
-          "strike-plane"
+          "strike-plane",
+          "unselectable"
         ],
         "windup": 0
       }
@@ -2746,8 +2771,8 @@
         "hp": 600,
         "cost": 0,
         "armor": "light",
-        "sight": 1,
-        "speed": 1200,
+        "sight": 0,
+        "speed": 3800,
         "movement": "air",
         "immune": true,
         "weapons": [
@@ -2759,7 +2784,8 @@
         "tags": [
           "recon-plane",
           "psi-immune",
-          "bombable"
+          "bombable",
+          "unselectable"
         ],
         "windup": 0
       }
@@ -2774,8 +2800,8 @@
         "hp": 50,
         "cost": 50,
         "armor": "special_2",
-        "sight": 1,
-        "speed": 3200,
+        "sight": 0,
+        "speed": 5100,
         "movement": "air",
         "immune": true,
         "weapons": [],
@@ -2784,7 +2810,8 @@
         "rateDown": 0,
         "tags": [
           "psi-immune",
-          "bombable"
+          "bombable",
+          "unselectable"
         ],
         "windup": 0
       }
@@ -2810,7 +2837,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -2837,7 +2865,8 @@
           "insignificant",
           "tech-site",
           "bombable",
-          "psi-immune"
+          "psi-immune",
+          "rubble"
         ],
         "windup": 0
       }
@@ -2863,7 +2892,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -2889,7 +2919,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -2915,7 +2946,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -2966,7 +2998,8 @@
         "tags": [
           "bio",
           "spyable",
-          "bombable"
+          "bombable",
+          "drainable"
         ],
         "windup": 0
       }
@@ -3117,7 +3150,8 @@
         "tags": [
           "insignificant",
           "wall",
-          "bombable"
+          "bombable",
+          "unselectable"
         ],
         "windup": 0
       }
@@ -3153,9 +3187,15 @@
           "antiair",
           "guard",
           "turret",
-          "bombable"
+          "bombable",
+          "drainable"
         ],
-        "windup": 0
+        "windup": 0,
+        "eliteThresholds": [
+          100,
+          200,
+          300
+        ]
       }
     },
     {
@@ -3183,7 +3223,8 @@
           "tether",
           "detect-disguise",
           "psi-immune",
-          "bombable"
+          "bombable",
+          "drainable"
         ],
         "windup": 0
       }
@@ -3289,7 +3330,8 @@
           "insignificant",
           "tech-site",
           "bombable",
-          "psi-immune"
+          "psi-immune",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3342,7 +3384,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3368,7 +3411,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3394,7 +3438,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3419,7 +3464,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3444,7 +3490,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3459,7 +3506,7 @@
         "hp": 3000,
         "cost": 0,
         "armor": "steel",
-        "sight": 4,
+        "sight": 0,
         "speed": 0,
         "movement": "civil",
         "immune": true,
@@ -3470,7 +3517,9 @@
         "rateUp": 1,
         "rateDown": 0,
         "tags": [
-          "bombable"
+          "bombable",
+          "rubble",
+          "overpowerable"
         ],
         "windup": 0
       }
@@ -3495,7 +3544,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3521,7 +3571,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3546,7 +3597,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3572,7 +3624,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3597,7 +3650,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3623,7 +3677,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3649,7 +3704,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3675,7 +3731,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3701,7 +3758,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3727,7 +3785,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3753,7 +3812,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3779,7 +3839,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3805,7 +3866,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3831,7 +3893,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3857,7 +3920,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3908,7 +3972,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3934,7 +3999,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -3975,7 +4041,7 @@
         "hp": 100,
         "cost": 250,
         "armor": "wood",
-        "sight": 4,
+        "sight": 0,
         "speed": 0,
         "movement": "civil",
         "immune": true,
@@ -4161,7 +4227,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4187,7 +4254,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4213,7 +4281,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4239,7 +4308,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4263,7 +4333,8 @@
         "rateUp": 1,
         "rateDown": 0,
         "tags": [
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4344,7 +4415,8 @@
           "spyable",
           "slave-mine",
           "psi-immune",
-          "bombable"
+          "bombable",
+          "resource-destination"
         ],
         "windup": 0
       }
@@ -4420,7 +4492,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4445,7 +4518,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4471,7 +4545,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4497,7 +4572,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4512,7 +4588,7 @@
         "hp": 5,
         "cost": 0,
         "armor": "concrete",
-        "sight": 4,
+        "sight": 0,
         "speed": 0,
         "movement": "civil",
         "immune": true,
@@ -4522,7 +4598,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "unselectable"
         ],
         "windup": 0
       }
@@ -4537,7 +4614,7 @@
         "hp": 5,
         "cost": 0,
         "armor": "concrete",
-        "sight": 4,
+        "sight": 0,
         "speed": 0,
         "movement": "civil",
         "immune": true,
@@ -4547,7 +4624,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "unselectable"
         ],
         "windup": 0
       }
@@ -4562,7 +4640,7 @@
         "hp": 5,
         "cost": 0,
         "armor": "concrete",
-        "sight": 4,
+        "sight": 0,
         "speed": 0,
         "movement": "civil",
         "immune": true,
@@ -4572,7 +4650,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "unselectable"
         ],
         "windup": 0
       }
@@ -4587,7 +4666,7 @@
         "hp": 5,
         "cost": 0,
         "armor": "concrete",
-        "sight": 4,
+        "sight": 0,
         "speed": 0,
         "movement": "civil",
         "immune": true,
@@ -4597,7 +4676,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "unselectable"
         ],
         "windup": 0
       }
@@ -4612,7 +4692,7 @@
         "hp": 5,
         "cost": 0,
         "armor": "concrete",
-        "sight": 4,
+        "sight": 0,
         "speed": 0,
         "movement": "civil",
         "immune": true,
@@ -4622,7 +4702,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "unselectable"
         ],
         "windup": 0
       }
@@ -4649,7 +4730,8 @@
           "insignificant",
           "tech-site",
           "bombable",
-          "psi-immune"
+          "psi-immune",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4675,7 +4757,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4700,7 +4783,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4726,7 +4810,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4741,7 +4826,7 @@
         "hp": 3000,
         "cost": 0,
         "armor": "steel",
-        "sight": 4,
+        "sight": 0,
         "speed": 0,
         "movement": "civil",
         "immune": true,
@@ -4753,7 +4838,9 @@
         "rateDown": 0,
         "tags": [
           "turret",
-          "bombable"
+          "bombable",
+          "rubble",
+          "overpowerable"
         ],
         "windup": 0
       }
@@ -4768,7 +4855,7 @@
         "hp": 1000,
         "cost": 0,
         "armor": "concrete",
-        "sight": 4,
+        "sight": 0,
         "speed": 0,
         "movement": "civil",
         "immune": true,
@@ -4778,7 +4865,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "unselectable"
         ],
         "windup": 0
       }
@@ -4793,7 +4881,7 @@
         "hp": 1000,
         "cost": 0,
         "armor": "concrete",
-        "sight": 4,
+        "sight": 0,
         "speed": 0,
         "movement": "civil",
         "immune": true,
@@ -4803,7 +4891,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "unselectable"
         ],
         "windup": 0
       }
@@ -4829,7 +4918,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4855,7 +4945,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4881,7 +4972,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4906,7 +4998,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4931,7 +5024,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4957,7 +5051,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -4983,7 +5078,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5009,7 +5105,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5035,7 +5132,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5061,7 +5159,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5087,7 +5186,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5112,7 +5212,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5137,7 +5238,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5162,7 +5264,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5187,7 +5290,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5212,7 +5316,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5237,7 +5342,8 @@
         "rateDown": 0,
         "tags": [
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5338,7 +5444,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5364,7 +5471,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5390,7 +5498,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5416,7 +5525,8 @@
         "tags": [
           "garrison",
           "insignificant",
-          "bombable"
+          "bombable",
+          "rubble"
         ],
         "windup": 0
       }
@@ -5625,16 +5735,6 @@
       "path": [
         "products",
         "yuri",
-        "time"
-      ],
-      "value": 1215,
-      "replaces": "*"
-    },
-    {
-      "op": "replace",
-      "path": [
-        "products",
-        "yuri",
         "recycleValue"
       ],
       "value": 400,
@@ -5781,16 +5881,6 @@
       "path": [
         "products",
         "civan",
-        "time"
-      ],
-      "value": 2700,
-      "replaces": "*"
-    },
-    {
-      "op": "replace",
-      "path": [
-        "products",
-        "civan",
         "recycleValue"
       ],
       "value": 500,
@@ -5827,16 +5917,6 @@
         "yabrck",
         "yatech"
       ],
-      "replaces": "*"
-    },
-    {
-      "op": "replace",
-      "path": [
-        "products",
-        "yuripr",
-        "time"
-      ],
-      "value": 2295,
       "replaces": "*"
     },
     {
@@ -5907,16 +5987,6 @@
         "limit"
       ],
       "value": 1,
-      "replaces": "*"
-    },
-    {
-      "op": "replace",
-      "path": [
-        "products",
-        "tany",
-        "time"
-      ],
-      "value": 2295,
       "replaces": "*"
     },
     {
@@ -6130,16 +6200,6 @@
       "value": 1750
     },
     {
-      "op": "replace",
-      "path": [
-        "products",
-        "htnk",
-        "time"
-      ],
-      "value": 1755,
-      "replaces": "*"
-    },
-    {
       "op": "add",
       "path": [
         "products",
@@ -6234,16 +6294,6 @@
       "value": 100
     },
     {
-      "op": "replace",
-      "path": [
-        "products",
-        "mtnk",
-        "time"
-      ],
-      "value": 1620,
-      "replaces": "*"
-    },
-    {
       "op": "add",
       "path": [
         "products",
@@ -6253,16 +6303,6 @@
       "value": 700
     },
     {
-      "op": "replace",
-      "path": [
-        "products",
-        "trucka",
-        "time"
-      ],
-      "value": 135,
-      "replaces": "*"
-    },
-    {
       "op": "add",
       "path": [
         "products",
@@ -6270,16 +6310,6 @@
         "recycleValue"
       ],
       "value": 100
-    },
-    {
-      "op": "replace",
-      "path": [
-        "products",
-        "truckb",
-        "time"
-      ],
-      "value": 135,
-      "replaces": "*"
     },
     {
       "op": "add",
@@ -6456,16 +6486,6 @@
       "value": 750
     },
     {
-      "op": "replace",
-      "path": [
-        "products",
-        "ttnk",
-        "time"
-      ],
-      "value": 2160,
-      "replaces": "*"
-    },
-    {
       "op": "add",
       "path": [
         "products",
@@ -6514,16 +6534,6 @@
       "value": [
         "yaweap"
       ],
-      "replaces": "*"
-    },
-    {
-      "op": "replace",
-      "path": [
-        "products",
-        "ltnk",
-        "time"
-      ],
-      "value": 1620,
       "replaces": "*"
     },
     {
@@ -6876,16 +6886,6 @@
       "replaces": "*"
     },
     {
-      "op": "replace",
-      "path": [
-        "products",
-        "cruise",
-        "time"
-      ],
-      "value": 135,
-      "replaces": "*"
-    },
-    {
       "op": "add",
       "path": [
         "products",
@@ -6902,16 +6902,6 @@
         "faction"
       ],
       "value": "",
-      "replaces": "*"
-    },
-    {
-      "op": "replace",
-      "path": [
-        "products",
-        "tug",
-        "time"
-      ],
-      "value": 135,
       "replaces": "*"
     },
     {
@@ -8450,7 +8440,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 675,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -8484,7 +8473,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -8503,7 +8491,12 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "guardRange": 9,
+        "scannerRange": 5,
+        "preventAttackMove": true,
+        "kit": "gun:defusekit",
+        "crawls": true
       }
     },
     {
@@ -8528,7 +8521,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 540,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -8562,7 +8554,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -8592,7 +8583,14 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "muzzle": {
+          "forward": 80,
+          "lateral": 0,
+          "height": 90
+        },
+        "openTransportWeapon": 1,
+        "crawls": true
       }
     },
     {
@@ -8617,7 +8615,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 270,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -8651,7 +8648,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -8681,7 +8677,8 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "crawls": true
       }
     },
     {
@@ -8707,7 +8704,6 @@
         ],
         "bypass": [],
         "limit": 1,
-        "time": 2295,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -8741,7 +8737,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "strikeTeam": {
@@ -8781,7 +8776,8 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "openTransportWeapon": 0
       }
     },
     {
@@ -8806,7 +8802,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 675,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -8840,7 +8835,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -8870,7 +8864,8 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "guardRange": 2
       }
     },
     {
@@ -8896,7 +8891,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 1080,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -8930,7 +8924,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -8959,7 +8952,8 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "crawls": true
       }
     },
     {
@@ -8982,7 +8976,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -9016,7 +9009,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -9035,7 +9027,9 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "crawls": true,
+        "fraidyCat": true
       }
     },
     {
@@ -9058,7 +9052,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -9092,7 +9085,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -9111,7 +9103,9 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "crawls": true,
+        "fraidyCat": true
       }
     },
     {
@@ -9134,7 +9128,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -9168,7 +9161,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -9187,7 +9179,14 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "muzzle": {
+          "forward": 100,
+          "lateral": -25,
+          "height": 135
+        },
+        "crawls": true,
+        "fraidyCat": true
       }
     },
     {
@@ -9210,7 +9209,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -9244,7 +9242,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -9286,7 +9283,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -9320,7 +9316,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -9339,7 +9334,8 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "fraidyCat": true
       }
     },
     {
@@ -9362,7 +9358,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -9396,7 +9391,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -9415,7 +9409,9 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "guardRange": 6,
+        "fraidyCat": true
       }
     },
     {
@@ -9438,7 +9434,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -9472,7 +9467,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -9491,7 +9485,9 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "crawls": true,
+        "fraidyCat": true
       }
     },
     {
@@ -9510,13 +9506,12 @@
         "excluded": [],
         "producers": [],
         "provides": [],
-        "tech": -1,
+        "tech": 11,
         "requires": [
           "radar"
         ],
         "bypass": [],
         "limit": 0,
-        "time": 945,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -9550,7 +9545,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -9580,7 +9574,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "jumpjet": {
+          "height": 500,
+          "climb": 20,
+          "acceleration": 2,
+          "turnRate": 4,
+          "balloon": true,
+          "crash": 25,
+          "crashable": true
+        },
+        "hoverAttack": true,
+        "fearless": true
       }
     },
     {
@@ -9603,7 +9608,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 4185,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -9636,7 +9640,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -9665,7 +9668,8 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "guardRange": 5
       }
     },
     {
@@ -9688,7 +9692,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 1485,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -9722,7 +9725,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -9751,7 +9753,9 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "guardRange": 5,
+        "scannerRange": 5
       }
     },
     {
@@ -9774,7 +9778,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -9809,7 +9812,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -9862,7 +9864,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -9896,7 +9897,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -9915,7 +9915,8 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "fraidyCat": true
       }
     },
     {
@@ -9942,7 +9943,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 270,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -9976,7 +9976,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -10007,7 +10006,8 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "scannerRange": 5
       }
     },
     {
@@ -10034,7 +10034,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 270,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -10068,7 +10067,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -10099,7 +10097,8 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "scannerRange": 5
       }
     },
     {
@@ -10124,7 +10123,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 1350,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -10158,7 +10156,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 12,
         "special": "",
         "charge": 900,
@@ -10177,7 +10174,11 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "turnRate": 5,
+        "weight": 1000,
+        "bunkerable": false,
+        "maxDebris": 3
       }
     },
     {
@@ -10204,7 +10205,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 4725,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -10238,7 +10238,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -10257,7 +10256,12 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "driveSteps": 163,
+        "acceleration": 30,
+        "crewed": true,
+        "bunkerable": false,
+        "maxDebris": 6
       }
     },
     {
@@ -10285,7 +10289,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 2160,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -10319,7 +10322,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -10338,7 +10340,19 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "buildTimePercent": 80,
+        "driveSteps": 163,
+        "muzzle": {
+          "forward": 120,
+          "lateral": 0,
+          "height": 185
+        },
+        "deployFacing": 0,
+        "slaveReload": 25,
+        "bunkerable": false,
+        "maxDebris": 6,
+        "tireLimit": 4
       }
     },
     {
@@ -10364,7 +10378,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -10398,7 +10411,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -10417,7 +10429,11 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "driveSteps": 163,
+        "acceleration": 30,
+        "maxDebris": 3,
+        "tireLimit": 6
       }
     },
     {
@@ -10443,7 +10459,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 945,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -10477,7 +10492,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -10518,7 +10532,9 @@
         ],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "driveSteps": 163,
+        "maxDebris": 3
       }
     },
     {
@@ -10545,7 +10561,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 3105,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -10579,7 +10594,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 5,
         "special": "",
         "charge": 900,
@@ -10608,7 +10622,9 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "driveSteps": 163,
+        "maxDebris": 3
       }
     },
     {
@@ -10635,7 +10651,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 1485,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -10669,7 +10684,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -10696,7 +10710,10 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "driveSteps": 163,
+        "bunkerable": false,
+        "maxDebris": 3
       }
     },
     {
@@ -10722,7 +10739,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 1620,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -10756,7 +10772,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -10775,7 +10790,13 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "buildTimePercent": 110,
+        "driveSteps": 163,
+        "suppressionThreshold": 5,
+        "scannerRange": 5,
+        "bunkerable": false,
+        "maxDebris": 2
       }
     },
     {
@@ -10801,7 +10822,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -10835,7 +10855,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 5,
         "special": "",
         "charge": 900,
@@ -10854,7 +10873,11 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "driveSteps": 163,
+        "acceleration": 30,
+        "maxDebris": 3,
+        "tireLimit": 6
       }
     },
     {
@@ -10880,7 +10903,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -10914,7 +10936,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -10933,7 +10954,11 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "driveSteps": 163,
+        "acceleration": 30,
+        "maxDebris": 3,
+        "tireLimit": 6
       }
     },
     {
@@ -10959,7 +10984,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 3105,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -10993,7 +11017,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -11023,7 +11046,17 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "turnRate": 2,
+        "driveSteps": 163,
+        "acceleration": 30,
+        "muzzle": {
+          "forward": 225,
+          "lateral": 65,
+          "height": 0
+        },
+        "weight": 4000,
+        "cloakingSpeed": 1
       }
     },
     {
@@ -11049,7 +11082,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 1620,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -11083,7 +11115,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -11111,9 +11142,31 @@
         "eliteAntiAir": [],
         "antiAir": [],
         "ammo": 0,
-        "deployFireDelay": 24,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "muzzle": {
+          "forward": 200,
+          "lateral": 0,
+          "height": 250
+        },
+        "jumpjet": {
+          "height": 500,
+          "climb": 10,
+          "acceleration": 2,
+          "turnRate": 4,
+          "balloon": false,
+          "crash": 40,
+          "crashable": true
+        },
+        "hoverAttack": true,
+        "bunkerable": false,
+        "preventAttackMove": true,
+        "maxDebris": 3,
+        "deployment": {
+          "frames": 11,
+          "hold": 9,
+          "turnRate": 5
+        }
       }
     },
     {
@@ -11139,7 +11192,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -11173,7 +11225,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -11192,7 +11243,11 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "driveSteps": 163,
+        "acceleration": 30,
+        "maxDebris": 3,
+        "tireLimit": 6
       }
     },
     {
@@ -11219,7 +11274,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 2700,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -11253,7 +11307,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -11282,7 +11335,9 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "driveSteps": 163,
+        "maxDebris": 3
       }
     },
     {
@@ -11308,10 +11363,9 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 2700,
         "power": 0,
         "powered": false,
-        "deathWeapon": "",
+        "deathWeapon": "gun:blimpbombeffect",
         "deathPercent": 10,
         "dropCount": 0,
         "gapRadius": 0,
@@ -11342,7 +11396,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -11371,7 +11424,17 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "jumpjet": {
+          "height": 750,
+          "climb": 8,
+          "acceleration": 2,
+          "turnRate": 4,
+          "balloon": true,
+          "crash": 15,
+          "crashable": true
+        },
+        "maxDebris": 14
       }
     },
     {
@@ -11398,7 +11461,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 1215,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -11432,7 +11494,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -11461,7 +11522,14 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "buildTimePercent": 130,
+        "muzzle": {
+          "forward": 150,
+          "lateral": 0,
+          "height": 100
+        },
+        "maxDebris": 2
       }
     },
     {
@@ -11487,7 +11555,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -11521,7 +11588,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -11540,7 +11606,11 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "driveSteps": 163,
+        "acceleration": 30,
+        "maxDebris": 3,
+        "tireLimit": 6
       }
     },
     {
@@ -11566,7 +11636,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -11600,7 +11669,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -11619,7 +11687,11 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "driveSteps": 163,
+        "acceleration": 30,
+        "maxDebris": 3,
+        "tireLimit": 6
       }
     },
     {
@@ -11645,7 +11717,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -11679,7 +11750,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -11698,7 +11768,11 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "driveSteps": 163,
+        "acceleration": 30,
+        "maxDebris": 3,
+        "tireLimit": 6
       }
     },
     {
@@ -11724,7 +11798,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -11758,7 +11831,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -11777,7 +11849,11 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "driveSteps": 163,
+        "acceleration": 30,
+        "maxDebris": 3,
+        "tireLimit": 6
       }
     },
     {
@@ -11803,7 +11879,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -11836,7 +11911,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -11855,7 +11929,11 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "driveSteps": 163,
+        "acceleration": 30,
+        "maxDebris": 3,
+        "tireLimit": 6
       }
     },
     {
@@ -11878,10 +11956,9 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
-        "deathWeapon": "",
+        "deathWeapon": "gun:blimpbomb",
         "deathPercent": 10,
         "dropCount": 0,
         "gapRadius": 0,
@@ -11911,7 +11988,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -11928,9 +12004,19 @@
         "eliteStages": [],
         "eliteAntiAir": [],
         "antiAir": [],
-        "ammo": 2,
+        "ammo": 1,
         "reload": 270,
-        "grants": []
+        "grants": [],
+        "fixedWing": true,
+        "flightTurnRate": 2,
+        "crewed": true,
+        "muzzle": {
+          "forward": 25,
+          "lateral": 100,
+          "height": 0
+        },
+        "rollAngle": 30,
+        "maxDebris": 2
       }
     },
     {
@@ -11953,10 +12039,9 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
-        "deathWeapon": "",
+        "deathWeapon": "gun:blimpbomb",
         "deathPercent": 10,
         "dropCount": 0,
         "gapRadius": 0,
@@ -11986,7 +12071,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -12005,7 +12089,12 @@
         "antiAir": [],
         "ammo": 100,
         "reload": 270,
-        "grants": []
+        "grants": [],
+        "fixedWing": true,
+        "flightTurnRate": 2,
+        "crewed": true,
+        "rollAngle": 30,
+        "maxDebris": 2
       }
     },
     {
@@ -12028,7 +12117,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -12061,7 +12149,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -12080,7 +12167,9 @@
         "antiAir": [],
         "ammo": 1,
         "reload": 270,
-        "grants": []
+        "grants": [],
+        "guardRange": 30,
+        "maxDebris": 2
       }
     },
     {
@@ -12103,7 +12192,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -12136,7 +12224,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -12155,7 +12242,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 5,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -12180,7 +12278,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -12213,7 +12310,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -12232,7 +12328,11 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "needsEngineer": true,
+        "roofHeight": 5,
+        "minDebris": 4,
+        "maxDebris": 8
       }
     },
     {
@@ -12255,7 +12355,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -12288,7 +12387,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -12307,7 +12405,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -12330,7 +12439,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -12363,7 +12471,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -12382,7 +12489,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 5,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -12405,7 +12523,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -12438,7 +12555,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -12457,7 +12573,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 5,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -12485,7 +12612,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 4725,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -12518,7 +12644,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -12537,7 +12662,23 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 27,
+        "roofHeight": 4,
+        "minDebris": 7,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris2lg",
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm",
+          "dbris6lg",
+          "dbris6sm",
+          "dbris7lg"
+        ]
       }
     },
     {
@@ -12566,7 +12707,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 945,
         "power": 150,
         "powered": false,
         "deathWeapon": "",
@@ -12618,7 +12758,19 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 23,
+        "roofHeight": 4,
+        "minDebris": 4,
+        "maxDebris": 6,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm"
+        ]
       }
     },
     {
@@ -12650,7 +12802,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 675,
         "power": -10,
         "powered": false,
         "deathWeapon": "",
@@ -12662,9 +12813,13 @@
         "solidRows": 2,
         "exit": {
           "x": 1,
-          "y": 2,
+          "y": 1,
           "dx": 0,
-          "dy": 1
+          "dy": 1,
+          "offset": {
+            "x": -64,
+            "y": 64
+          }
         },
         "anchor": true,
         "wallRange": 0,
@@ -12688,7 +12843,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -12707,7 +12861,19 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 25,
+        "roofHeight": 7,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm"
+        ]
       }
     },
     {
@@ -12741,7 +12907,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 3105,
         "power": -25,
         "powered": false,
         "deathWeapon": "",
@@ -12779,7 +12944,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -12798,7 +12962,23 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 25,
+        "roofHeight": 5,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris2lg",
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm",
+          "dbris6sm",
+          "dbris7lg",
+          "dbris7sm"
+        ]
       }
     },
     {
@@ -12829,7 +13009,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 1485,
         "power": -25,
         "powered": false,
         "deathWeapon": "",
@@ -12867,7 +13046,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -12886,7 +13064,24 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 25,
+        "roofHeight": 8,
+        "explodes": true,
+        "minDebris": 6,
+        "maxDebris": 12,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris2lg",
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm",
+          "dbris6lg",
+          "dbris6sm",
+          "dbris7lg"
+        ]
       }
     },
     {
@@ -12914,7 +13109,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 1215,
         "power": -25,
         "powered": false,
         "deathWeapon": "",
@@ -12947,7 +13141,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -12966,7 +13159,19 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 25,
+        "roofHeight": 3,
+        "minDebris": 4,
+        "maxDebris": 8,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm"
+        ]
       }
     },
     {
@@ -12997,7 +13202,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 3105,
         "power": -100,
         "powered": true,
         "deathWeapon": "",
@@ -13030,7 +13234,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "force",
         "charge": 4500,
@@ -13049,7 +13252,23 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 25,
+        "abilityKey": "forceshieldspecial",
+        "abilityPowered": true,
+        "roofHeight": 10,
+        "minDebris": 6,
+        "maxDebris": 12,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris2lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm",
+          "dbris6sm",
+          "dbrs10lg"
+        ]
       }
     },
     {
@@ -13074,7 +13293,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 405,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -13107,7 +13325,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -13126,7 +13343,9 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "buildCoefficient": 3,
+        "guardRange": 5
       }
     },
     {
@@ -13153,7 +13372,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 1485,
         "power": -50,
         "powered": true,
         "deathWeapon": "",
@@ -13186,7 +13404,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -13216,9 +13433,24 @@
           "gun:aagattcann3"
         ],
         "ammo": 0,
-        "fireRatePercent": 70,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "turretAnimX": 0,
+        "turretAnimY": 15,
+        "fireCheckInterval": 2,
+        "turretRate": 10,
+        "makeFrames": 13,
+        "roofHeight": 3,
+        "minDebris": 2,
+        "maxDebris": 3,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm"
+        ]
       }
     },
     {
@@ -13245,7 +13477,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 2295,
         "power": -100,
         "powered": true,
         "deathWeapon": "",
@@ -13278,7 +13509,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -13296,9 +13526,20 @@
         "eliteAntiAir": [],
         "antiAir": [],
         "ammo": 0,
-        "fireRatePercent": 70,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 31,
+        "roofHeight": 8,
+        "minDebris": 1,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm"
+        ]
       }
     },
     {
@@ -13329,9 +13570,8 @@
         ],
         "bypass": [],
         "limit": 1,
-        "time": 3915,
         "power": -200,
-        "powered": false,
+        "powered": true,
         "deathWeapon": "",
         "deathPercent": 100,
         "dropCount": 0,
@@ -13363,7 +13603,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -13382,7 +13621,28 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "infantryCostBonus": 1000000,
+        "vehicleCostBonus": 750000,
+        "aircraftCostBonus": 1000000,
+        "structureCostBonus": 1000000,
+        "defenseCostBonus": 1000000,
+        "makeFrames": 26,
+        "roofHeight": 8,
+        "minDebris": 1,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris2lg",
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm",
+          "dbris6lg",
+          "dbris6sm",
+          "dbris7lg"
+        ]
       }
     },
     {
@@ -13410,7 +13670,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 945,
         "power": -50,
         "powered": false,
         "deathWeapon": "",
@@ -13443,7 +13702,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -13462,7 +13720,11 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 30,
+        "roofHeight": 5,
+        "minDebris": 5,
+        "maxDebris": 15
       }
     },
     {
@@ -13490,7 +13752,6 @@
         ],
         "bypass": [],
         "limit": 1,
-        "time": 3915,
         "power": -200,
         "powered": true,
         "deathWeapon": "",
@@ -13523,7 +13784,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "mutate",
         "charge": 4500,
@@ -13542,7 +13802,26 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 26,
+        "abilityKey": "geneticconverterspecial",
+        "abilityPowered": true,
+        "roofHeight": 8,
+        "payload": "gun:mutate-explosion",
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris2lg",
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm",
+          "dbris6sm",
+          "dbris7lg",
+          "dbris7sm"
+        ]
       }
     },
     {
@@ -13565,7 +13844,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -13598,7 +13876,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -13626,6 +13903,19 @@
           "grant-ttnk",
           "grant-dtruck",
           "grant-gtgcan"
+        ],
+        "needsEngineer": true,
+        "roofHeight": 6,
+        "minDebris": 4,
+        "maxDebris": 8,
+        "debrisAnims": [
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm",
+          "dbris6sm",
+          "dbris7lg",
+          "dbris7sm"
         ]
       }
     },
@@ -13654,7 +13944,6 @@
         ],
         "bypass": [],
         "limit": 1,
-        "time": 7830,
         "power": -200,
         "powered": true,
         "deathWeapon": "",
@@ -13687,7 +13976,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "control",
         "payload": "gun:dominator-blast",
@@ -13707,7 +13995,22 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 24,
+        "abilityKey": "psychicdominatorspecial",
+        "abilityPowered": true,
+        "roofHeight": 5,
+        "minDebris": 7,
+        "maxDebris": 14,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris3sm",
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm"
+        ]
       }
     },
     {
@@ -13730,7 +14033,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -13763,7 +14065,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -13782,7 +14083,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 6,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -13805,7 +14117,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -13838,7 +14149,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -13857,7 +14167,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 14,
+        "minDebris": 6,
+        "maxDebris": 14,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -13880,7 +14201,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -13913,7 +14233,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -13932,7 +14251,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 11,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -13955,7 +14285,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -13988,7 +14317,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -14007,7 +14335,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -14030,7 +14369,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -14063,7 +14401,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -14082,7 +14419,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -14105,7 +14453,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": -100,
         "powered": true,
         "deathWeapon": "",
@@ -14138,7 +14485,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -14156,9 +14502,11 @@
         "eliteAntiAir": [],
         "antiAir": [],
         "ammo": 0,
-        "fireRatePercent": 70,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 9,
+        "minDebris": 5,
+        "maxDebris": 15
       }
     },
     {
@@ -14181,7 +14529,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -14214,7 +14561,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -14233,7 +14579,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 17,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -14256,7 +14613,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -14289,7 +14645,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -14308,7 +14663,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 4,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -14331,7 +14697,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -14364,7 +14729,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -14383,7 +14747,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 4,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -14406,7 +14781,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -14439,7 +14813,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -14458,7 +14831,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 7,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -14481,7 +14865,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -14514,7 +14897,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -14533,7 +14915,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 3,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -14556,7 +14949,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -14589,7 +14981,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -14608,7 +14999,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 3,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -14631,7 +15033,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -14664,7 +15065,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -14683,7 +15083,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 3,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -14706,7 +15117,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -14739,7 +15149,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -14758,7 +15167,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 6,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -14781,7 +15201,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -14814,7 +15233,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -14833,7 +15251,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 6,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -14856,7 +15285,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -14889,7 +15317,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -14908,7 +15335,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -14931,7 +15369,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -14964,7 +15401,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -14983,7 +15419,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -15006,7 +15453,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -15039,7 +15485,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -15058,7 +15503,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -15081,7 +15537,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -15114,7 +15569,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -15133,7 +15587,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -15156,7 +15621,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -15189,7 +15653,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -15208,7 +15671,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -15231,7 +15705,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -15264,7 +15737,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -15283,7 +15755,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -15306,7 +15789,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -15339,7 +15821,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -15358,7 +15839,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 20,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -15381,7 +15873,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -15414,7 +15905,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -15433,7 +15923,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -15456,7 +15957,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -15489,7 +15989,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -15508,7 +16007,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 13,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -15534,7 +16044,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 540,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -15567,7 +16076,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 1,
         "special": "",
         "charge": 900,
@@ -15586,7 +16094,11 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 10,
+        "roofHeight": 3,
+        "minDebris": 5,
+        "maxDebris": 15
       }
     },
     {
@@ -15612,7 +16124,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 270,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -15645,7 +16156,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -15664,7 +16174,9 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 21,
+        "roofHeight": 2
       }
     },
     {
@@ -15687,7 +16199,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -15720,7 +16231,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -15739,7 +16249,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -15762,7 +16283,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -15795,7 +16315,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -15814,7 +16333,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -15837,7 +16367,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -15870,7 +16399,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -15889,7 +16417,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -15912,7 +16451,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -15945,7 +16483,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -15964,7 +16501,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -15987,7 +16535,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -16020,7 +16567,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -16039,7 +16585,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -16062,7 +16619,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -16095,7 +16651,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -16114,7 +16669,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -16137,7 +16703,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -16170,7 +16735,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -16189,7 +16753,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -16212,7 +16787,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -16245,7 +16819,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -16264,7 +16837,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -16287,7 +16871,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -16320,7 +16903,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -16339,7 +16921,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -16362,7 +16955,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -16395,7 +16987,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -16414,7 +17005,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -16439,7 +17041,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 4725,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -16472,7 +17073,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -16491,7 +17091,10 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 12,
+        "minDebris": 5,
+        "maxDebris": 15
       }
     },
     {
@@ -16514,7 +17117,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "gun:blimpbombeffect",
@@ -16547,7 +17149,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -16566,7 +17167,19 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 5,
+        "explodes": true,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -16596,7 +17209,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 945,
         "power": -100,
         "powered": true,
         "deathWeapon": "",
@@ -16611,7 +17223,7 @@
         "wallRange": 0,
         "adjacent": 2,
         "marine": false,
-        "capturable": false,
+        "capturable": true,
         "repairable": true,
         "sellable": true,
         "deploy": "",
@@ -16629,7 +17241,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -16648,7 +17259,23 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 20,
+        "roofHeight": 4,
+        "minDebris": 6,
+        "maxDebris": 12,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris2lg",
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm",
+          "dbris6lg",
+          "dbris6sm",
+          "dbris7lg"
+        ]
       }
     },
     {
@@ -16677,7 +17304,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 3105,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -16711,7 +17337,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -16719,7 +17344,7 @@
         "secondary": "",
         "alternate": "",
         "occupy": "",
-        "trainable": false,
+        "trainable": true,
         "veteranAbilities": [],
         "eliteAbilities": [],
         "elite": "gun:20mmrapide",
@@ -16730,7 +17355,29 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "buildTimePercent": 115,
+        "muzzle": {
+          "forward": 120,
+          "lateral": 0,
+          "height": 185
+        },
+        "turretAnimX": -25,
+        "turretAnimY": 15,
+        "deployFacing": 0,
+        "makeFrames": 17,
+        "slaveReload": 25,
+        "roofHeight": 3,
+        "minDebris": 5,
+        "maxDebris": 10,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm"
+        ]
       }
     },
     {
@@ -16753,7 +17400,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 945,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -16786,7 +17432,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -16805,7 +17450,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 1,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbris1lg",
+          "dbris1sm",
+          "dbris4lg",
+          "dbris4sm",
+          "dbris5lg",
+          "dbris5sm"
+        ]
       }
     },
     {
@@ -16831,7 +17487,6 @@
         ],
         "bypass": [],
         "limit": 0,
-        "time": 675,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -16864,7 +17519,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 5,
         "special": "",
         "charge": 900,
@@ -16883,7 +17537,11 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "makeFrames": 25,
+        "roofHeight": 3,
+        "minDebris": 5,
+        "maxDebris": 15
       }
     },
     {
@@ -16906,7 +17564,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -16939,7 +17596,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -16958,7 +17614,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 4,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -16981,7 +17648,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -17014,7 +17680,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -17033,7 +17698,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 8,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -17056,7 +17732,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -17089,7 +17764,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -17108,7 +17782,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 4,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -17131,7 +17816,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -17164,7 +17848,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -17183,7 +17866,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 3,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -17206,7 +17900,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -17239,7 +17932,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -17281,7 +17973,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -17314,7 +18005,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -17356,7 +18046,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -17389,7 +18078,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -17431,7 +18119,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -17464,7 +18151,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -17506,7 +18192,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -17539,7 +18224,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -17581,7 +18265,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 200,
         "powered": false,
         "deathWeapon": "",
@@ -17614,7 +18297,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -17631,9 +18313,13 @@
         "eliteStages": [],
         "eliteAntiAir": [],
         "antiAir": [],
-        "ammo": 0,
+        "ammo": 5,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "needsEngineer": true,
+        "roofHeight": 6,
+        "minDebris": 5,
+        "maxDebris": 15
       }
     },
     {
@@ -17656,7 +18342,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -17689,7 +18374,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -17708,7 +18392,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 7,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -17731,7 +18426,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -17764,7 +18458,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -17783,7 +18476,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 2,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -17806,7 +18510,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -17839,7 +18542,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -17858,7 +18560,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 6,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -17881,7 +18594,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": -100,
         "powered": true,
         "deathWeapon": "",
@@ -17914,7 +18626,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -17932,9 +18643,13 @@
         "eliteAntiAir": [],
         "antiAir": [],
         "ammo": 0,
-        "fireRatePercent": 70,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "turretAnimX": 0,
+        "turretAnimY": -45,
+        "roofHeight": 9,
+        "minDebris": 5,
+        "maxDebris": 15
       }
     },
     {
@@ -17957,7 +18672,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -17990,7 +18704,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -18032,7 +18745,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -18065,7 +18777,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -18107,7 +18818,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -18140,7 +18850,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -18159,7 +18868,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 12,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -18182,7 +18902,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -18215,7 +18934,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -18234,7 +18952,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 7,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -18257,7 +18986,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -18290,7 +19018,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -18309,7 +19036,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 4,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -18332,7 +19070,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -18365,7 +19102,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -18384,7 +19120,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 17,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -18407,7 +19154,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -18440,7 +19186,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -18459,7 +19204,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 17,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -18482,7 +19238,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -18515,7 +19270,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -18534,7 +19288,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 9,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -18557,7 +19322,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -18590,7 +19354,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -18609,7 +19372,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 7,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -18632,7 +19406,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -18665,7 +19438,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -18684,7 +19456,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 6,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -18707,7 +19490,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -18740,7 +19522,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -18759,7 +19540,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 7,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -18782,7 +19574,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -18815,7 +19606,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -18834,7 +19624,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 6,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -18857,7 +19658,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -18890,7 +19690,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -18909,7 +19708,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 13,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -18932,7 +19742,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -18965,7 +19774,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -18984,7 +19792,9 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 6,
+        "noRubbleArt": true
       }
     },
     {
@@ -19007,7 +19817,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -19040,7 +19849,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -19059,7 +19867,9 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 6,
+        "noRubbleArt": true
       }
     },
     {
@@ -19082,7 +19892,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -19115,7 +19924,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -19134,7 +19942,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 5,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -19157,7 +19976,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -19190,7 +20008,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -19209,7 +20026,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 1,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -19232,7 +20060,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -19265,7 +20092,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -19284,7 +20110,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 1,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -19307,7 +20144,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -19340,7 +20176,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -19359,7 +20194,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 3,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -19382,7 +20228,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -19415,7 +20260,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -19434,7 +20278,8 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 2
       }
     },
     {
@@ -19457,7 +20302,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -19490,7 +20334,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -19509,7 +20352,8 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 2
       }
     },
     {
@@ -19532,7 +20376,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -19565,7 +20408,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -19584,7 +20426,8 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 2
       }
     },
     {
@@ -19607,7 +20450,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -19640,7 +20482,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -19659,7 +20500,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 6,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -19682,7 +20534,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -19715,7 +20566,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 10,
         "special": "",
         "charge": 900,
@@ -19734,7 +20584,18 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 6,
+        "minDebris": 5,
+        "maxDebris": 15,
+        "debrisAnims": [
+          "dbri-wm1",
+          "dbri-wm2",
+          "dbri-wm3",
+          "dbri-wm4",
+          "dbri-wm5",
+          "dbri-wm6"
+        ]
       }
     },
     {
@@ -19757,7 +20618,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -19790,7 +20650,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 8,
         "special": "",
         "charge": 900,
@@ -19809,7 +20668,10 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 2,
+        "minDebris": 5,
+        "maxDebris": 15
       }
     },
     {
@@ -19832,7 +20694,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -19865,7 +20726,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 8,
         "special": "",
         "charge": 900,
@@ -19884,7 +20744,10 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 2,
+        "minDebris": 5,
+        "maxDebris": 15
       }
     },
     {
@@ -19907,7 +20770,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -19940,7 +20802,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -19959,7 +20820,8 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 3
       }
     },
     {
@@ -19982,7 +20844,6 @@
         "requires": [],
         "bypass": [],
         "limit": 0,
-        "time": 135,
         "power": 0,
         "powered": false,
         "deathWeapon": "",
@@ -20015,7 +20876,6 @@
         "passengerWeapons": [],
         "elitePassengerWeapons": [],
         "demolition": "",
-        "extraPower": 100,
         "occupants": 0,
         "special": "",
         "charge": 900,
@@ -20034,7 +20894,8 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "roofHeight": 2
       }
     },
     {
@@ -20385,6 +21246,16 @@
       "path": [
         "weapons",
         "gun:doublepistols",
+        "rof"
+      ],
+      "value": 5,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:doublepistolse",
         "rof"
       ],
       "value": 5,
@@ -21507,7 +22378,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 50,
+        "warhead": "ssab"
       }
     },
     {
@@ -21545,7 +22418,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 50,
+        "warhead": "ssab"
       }
     },
     {
@@ -21583,7 +22458,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 50,
+        "warhead": "ssab"
       }
     },
     {
@@ -21621,7 +22498,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 50,
+        "warhead": "ssab"
       }
     },
     {
@@ -21660,7 +22539,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": true
+        "homing": true,
+        "centered": true,
+        "warhead": "superpsipulse"
       }
     },
     {
@@ -21675,7 +22556,7 @@
         "rof": 40,
         "range": 204800,
         "mode": "damage",
-        "speed": 7680,
+        "speed": 7600,
         "unlimited": false,
         "radius": 12800,
         "edgePercent": 50,
@@ -21698,7 +22579,16 @@
         "burst": 1,
         "delay": 3,
         "minimum": 25600,
-        "homing": true
+        "homing": true,
+        "guidance": {
+          "acceleration": 3,
+          "turnRate": 60,
+          "arm": 2,
+          "level": false
+        },
+        "proneDamage": 50,
+        "warhead": "guardwh",
+        "projectile": "aaheatseeker2"
       }
     },
     {
@@ -21713,7 +22603,7 @@
         "rof": 20,
         "range": 204800,
         "mode": "damage",
-        "speed": 10240,
+        "speed": 10200,
         "unlimited": false,
         "radius": 12800,
         "edgePercent": 50,
@@ -21736,7 +22626,16 @@
         "burst": 1,
         "delay": 3,
         "minimum": 25600,
-        "homing": true
+        "homing": true,
+        "guidance": {
+          "acceleration": 3,
+          "turnRate": 60,
+          "arm": 2,
+          "level": false
+        },
+        "proneDamage": 50,
+        "warhead": "guardwh",
+        "projectile": "aaheatseeker2"
       }
     },
     {
@@ -21774,7 +22673,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "saflame"
       }
     },
     {
@@ -21812,7 +22713,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 50,
+        "warhead": "ssabflame"
       }
     },
     {
@@ -21850,7 +22753,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "saflame"
       }
     },
     {
@@ -21888,7 +22793,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 50,
+        "warhead": "ssabflame"
       }
     },
     {
@@ -21911,9 +22818,9 @@
           "none": 200,
           "flak": 200,
           "plate": 100,
-          "light": 100,
-          "medium": 100,
-          "heavy": 100,
+          "light": 50,
+          "medium": 50,
+          "heavy": 50,
           "wood": 1,
           "steel": 1,
           "concrete": 1,
@@ -21926,7 +22833,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "boriswh"
       }
     },
     {
@@ -21964,7 +22873,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": true
+        "homing": true,
+        "windup": 0,
+        "warhead": "airstrikeflare"
       }
     },
     {
@@ -21975,11 +22886,11 @@
       ],
       "value": {
         "effect": "damage",
-        "damage": 375,
+        "damage": 750,
         "rof": 10,
         "range": 102400,
         "mode": "damage",
-        "speed": 17920,
+        "speed": 17900,
         "unlimited": false,
         "radius": 0,
         "edgePercent": 100,
@@ -22002,7 +22913,16 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": true
+        "homing": true,
+        "guidance": {
+          "acceleration": 3,
+          "turnRate": 100,
+          "arm": 2,
+          "level": false
+        },
+        "proneDamage": 50,
+        "warhead": "migwh",
+        "projectile": "airtogroundmissile"
       }
     },
     {
@@ -22025,9 +22945,9 @@
           "none": 200,
           "flak": 200,
           "plate": 100,
-          "light": 100,
-          "medium": 100,
-          "heavy": 100,
+          "light": 50,
+          "medium": 50,
+          "heavy": 50,
           "wood": 1,
           "steel": 1,
           "concrete": 1,
@@ -22040,7 +22960,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "boriswh"
       }
     },
     {
@@ -22078,7 +23000,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "fireInTransport": false,
+        "warhead": "battering"
       }
     },
     {
@@ -22116,7 +23040,10 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "fireInTransport": false,
+        "windup": 7,
+        "warhead": "smashing"
       }
     },
     {
@@ -22154,7 +23081,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "fireInTransport": false,
+        "warhead": "battering"
       }
     },
     {
@@ -22192,7 +23121,10 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "fireInTransport": false,
+        "windup": 7,
+        "warhead": "smashing"
       }
     },
     {
@@ -22230,7 +23162,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": true
+        "homing": true,
+        "proneDamage": 100,
+        "warhead": "virus"
       }
     },
     {
@@ -22268,7 +23202,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": true
+        "homing": true,
+        "proneDamage": 100,
+        "warhead": "virus"
       }
     },
     {
@@ -22306,7 +23242,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 100,
+        "warhead": "hollowpoint"
       }
     },
     {
@@ -22344,7 +23282,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 100,
+        "warhead": "hollowpoint"
       }
     },
     {
@@ -22382,7 +23322,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 100,
+        "warhead": "hollowpoint4"
       }
     },
     {
@@ -22397,7 +23339,7 @@
         "rof": 10,
         "range": 153600,
         "mode": "damage",
-        "speed": 25600,
+        "speed": 10500,
         "unlimited": false,
         "radius": 0,
         "edgePercent": 100,
@@ -22420,7 +23362,10 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "arcing": true,
+        "impactFrames": 39,
+        "warhead": "nukeb"
       }
     },
     {
@@ -22458,7 +23403,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "fireInTransport": false,
+        "warhead": "battering"
       }
     },
     {
@@ -22496,7 +23443,8 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "warhead": "smashing"
       }
     },
     {
@@ -22534,7 +23482,8 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "warhead": "lunarwh"
       }
     },
     {
@@ -22572,7 +23521,10 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "cellRangefinding": true,
+        "proneDamage": 50,
+        "warhead": "trexinfwh"
       }
     },
     {
@@ -22610,7 +23562,11 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "windup": 5,
+        "cellRangefinding": true,
+        "proneDamage": 50,
+        "warhead": "trexwh"
       }
     },
     {
@@ -22648,7 +23604,10 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "cellRangefinding": true,
+        "proneDamage": 70,
+        "warhead": "sa"
       }
     },
     {
@@ -22663,7 +23622,7 @@
         "rof": 60,
         "range": 128000,
         "mode": "damage",
-        "speed": 15360,
+        "speed": 9600,
         "unlimited": false,
         "radius": 7680,
         "edgePercent": 50,
@@ -22686,7 +23645,12 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "arcing": true,
+        "muzzleFrames": 4,
+        "impactFrames": 13,
+        "proneDamage": 50,
+        "warhead": "ap"
       }
     },
     {
@@ -22701,7 +23665,7 @@
         "rof": 50,
         "range": 128000,
         "mode": "damage",
-        "speed": 15360,
+        "speed": 9600,
         "unlimited": false,
         "radius": 7680,
         "edgePercent": 50,
@@ -22724,7 +23688,12 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "arcing": true,
+        "muzzleFrames": 11,
+        "impactFrames": 26,
+        "proneDamage": 50,
+        "warhead": "rhinape"
       }
     },
     {
@@ -22762,7 +23731,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "saflame"
       }
     },
     {
@@ -22800,7 +23771,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": true
+        "homing": true,
+        "proneDamage": 100,
+        "warhead": "virus"
       }
     },
     {
@@ -22839,7 +23812,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": true
+        "homing": true,
+        "centered": true,
+        "warhead": "superpsipulse"
       }
     },
     {
@@ -22854,7 +23829,7 @@
         "rof": 40,
         "range": 204800,
         "mode": "damage",
-        "speed": 7680,
+        "speed": 7600,
         "unlimited": false,
         "radius": 12800,
         "edgePercent": 50,
@@ -22877,7 +23852,16 @@
         "burst": 2,
         "delay": 3,
         "minimum": 25600,
-        "homing": true
+        "homing": true,
+        "guidance": {
+          "acceleration": 3,
+          "turnRate": 60,
+          "arm": 2,
+          "level": false
+        },
+        "proneDamage": 50,
+        "warhead": "guardwh",
+        "projectile": "aaheatseeker2"
       }
     },
     {
@@ -22915,7 +23899,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "gattwh"
       }
     },
     {
@@ -22953,7 +23939,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "gattwh"
       }
     },
     {
@@ -22991,7 +23979,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "sa"
       }
     },
     {
@@ -23029,7 +24019,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 80,
+        "warhead": "ssa"
       }
     },
     {
@@ -23067,7 +24059,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "gattwh"
       }
     },
     {
@@ -23105,7 +24099,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "gattwh"
       }
     },
     {
@@ -23143,7 +24139,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "sa"
       }
     },
     {
@@ -23181,7 +24179,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 80,
+        "warhead": "ssa"
       }
     },
     {
@@ -23219,7 +24219,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "gattwh"
       }
     },
     {
@@ -23257,7 +24259,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "gattwh"
       }
     },
     {
@@ -23295,7 +24299,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "gattwh"
       }
     },
     {
@@ -23333,7 +24339,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "gattwh"
       }
     },
     {
@@ -23371,7 +24379,8 @@
         "burst": 1,
         "delay": 3,
         "minimum": 76800,
-        "homing": true
+        "homing": true,
+        "warhead": "locomotorbeam"
       }
     },
     {
@@ -23409,7 +24418,8 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "warhead": "magneshakewh"
       }
     },
     {
@@ -23447,7 +24457,8 @@
         "burst": 1,
         "delay": 3,
         "minimum": 76800,
-        "homing": true
+        "homing": true,
+        "warhead": "locomotorbeam"
       }
     },
     {
@@ -23485,7 +24496,10 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": true
+        "homing": true,
+        "omniFire": true,
+        "centered": true,
+        "warhead": "psychgascreate"
       }
     },
     {
@@ -23500,7 +24514,7 @@
         "rof": 120,
         "range": 179200,
         "mode": "damage",
-        "speed": 3200,
+        "speed": 6400,
         "unlimited": false,
         "radius": 12800,
         "edgePercent": 80,
@@ -23523,7 +24537,20 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": true
+        "homing": true,
+        "guidance": {
+          "acceleration": 3,
+          "turnRate": 12,
+          "arm": 2,
+          "level": true,
+          "trailerInterval": 3,
+          "trailerFrames": 30
+        },
+        "decloakToFire": false,
+        "impactFrames": 16,
+        "proneDamage": 50,
+        "warhead": "apsplash2",
+        "projectile": "torpedo"
       }
     },
     {
@@ -23535,10 +24562,10 @@
       "value": {
         "effect": "damage",
         "damage": 200,
-        "rof": 308,
+        "rof": 50,
         "range": 512000,
         "mode": "damage",
-        "speed": 960,
+        "speed": 5100,
         "unlimited": false,
         "radius": 38400,
         "edgePercent": 25,
@@ -23559,10 +24586,33 @@
         "air": false,
         "ground": true,
         "burst": 2,
-        "delay": 3,
+        "delay": 20,
         "minimum": 204800,
         "homing": false,
-        "windup": 50
+        "windup": 120,
+        "missile": "cmisl",
+        "spawnRecovery": 60,
+        "flight": {
+          "acceleration": 100,
+          "altitude": 76800,
+          "course": {
+            "pitch": 100,
+            "turn": 100,
+            "rotation": 4,
+            "body": 128,
+            "lazy": false,
+            "forward": 0,
+            "lateral": 0,
+            "height": -40,
+            "raise": 100,
+            "secondForward": -70,
+            "initialPitch": 100,
+            "pause": 20
+          }
+        },
+        "omniFire": true,
+        "proneDamage": 70,
+        "warhead": "cmislwh"
       }
     },
     {
@@ -23577,7 +24627,7 @@
         "rof": 120,
         "range": 179200,
         "mode": "damage",
-        "speed": 2304,
+        "speed": 4600,
         "unlimited": false,
         "radius": 12800,
         "edgePercent": 80,
@@ -23600,7 +24650,20 @@
         "burst": 4,
         "delay": 3,
         "minimum": 0,
-        "homing": true
+        "homing": true,
+        "guidance": {
+          "acceleration": 3,
+          "turnRate": 12,
+          "arm": 2,
+          "level": true,
+          "trailerInterval": 3,
+          "trailerFrames": 30
+        },
+        "decloakToFire": false,
+        "impactFrames": 16,
+        "proneDamage": 50,
+        "warhead": "apsplash2",
+        "projectile": "torpedo"
       }
     },
     {
@@ -23612,10 +24675,10 @@
       "value": {
         "effect": "damage",
         "damage": 250,
-        "rof": 308,
+        "rof": 50,
         "range": 512000,
         "mode": "damage",
-        "speed": 960,
+        "speed": 5100,
         "unlimited": false,
         "radius": 76800,
         "edgePercent": 50,
@@ -23636,10 +24699,33 @@
         "air": false,
         "ground": true,
         "burst": 2,
-        "delay": 3,
+        "delay": 20,
         "minimum": 204800,
         "homing": false,
-        "windup": 50
+        "windup": 120,
+        "missile": "cmisl",
+        "spawnRecovery": 60,
+        "flight": {
+          "acceleration": 100,
+          "altitude": 76800,
+          "course": {
+            "pitch": 100,
+            "turn": 100,
+            "rotation": 4,
+            "body": 128,
+            "lazy": false,
+            "forward": 0,
+            "lateral": 0,
+            "height": -40,
+            "raise": 100,
+            "secondForward": -70,
+            "initialPitch": 100,
+            "pause": 20
+          }
+        },
+        "omniFire": true,
+        "proneDamage": 70,
+        "warhead": "cmislewh"
       }
     },
     {
@@ -23654,7 +24740,7 @@
         "rof": 100,
         "range": 307200,
         "mode": "damage",
-        "speed": 2560,
+        "speed": 14800,
         "unlimited": false,
         "radius": 25600,
         "edgePercent": 25,
@@ -23677,7 +24763,12 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "arcing": true,
+        "muzzleFrames": 4,
+        "impactFrames": 15,
+        "proneDamage": 50,
+        "warhead": "schopwh"
       }
     },
     {
@@ -23692,7 +24783,7 @@
         "rof": 100,
         "range": 307200,
         "mode": "damage",
-        "speed": 2560,
+        "speed": 14800,
         "unlimited": false,
         "radius": 25600,
         "edgePercent": 25,
@@ -23715,7 +24806,12 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "arcing": true,
+        "muzzleFrames": 4,
+        "impactFrames": 15,
+        "proneDamage": 50,
+        "warhead": "schopwh"
       }
     },
     {
@@ -23753,7 +24849,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "omniFire": true,
+        "warhead": "controller"
       }
     },
     {
@@ -23791,7 +24889,10 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "diskCharge": 17,
+        "omniFire": true,
+        "warhead": "diskwh"
       }
     },
     {
@@ -23829,7 +24930,10 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": true
+        "homing": true,
+        "omniFire": true,
+        "cellRangefinding": true,
+        "warhead": "antib"
       }
     },
     {
@@ -23867,7 +24971,10 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "diskCharge": 17,
+        "omniFire": true,
+        "warhead": "diskwh"
       }
     },
     {
@@ -23882,7 +24989,7 @@
         "rof": 60,
         "range": 128000,
         "mode": "damage",
-        "speed": 15360,
+        "speed": 9600,
         "unlimited": false,
         "radius": 7680,
         "edgePercent": 50,
@@ -23905,7 +25012,12 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "arcing": true,
+        "muzzleFrames": 4,
+        "impactFrames": 13,
+        "proneDamage": 50,
+        "warhead": "ap"
       }
     },
     {
@@ -23916,11 +25028,11 @@
       ],
       "value": {
         "effect": "damage",
-        "damage": 200,
+        "damage": 400,
         "rof": 10,
         "range": 230400,
         "mode": "damage",
-        "speed": 17920,
+        "speed": 17900,
         "unlimited": false,
         "radius": 10240,
         "edgePercent": 100,
@@ -23943,7 +25055,16 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": true
+        "homing": true,
+        "guidance": {
+          "acceleration": 3,
+          "turnRate": 100,
+          "arm": 2,
+          "level": false
+        },
+        "proneDamage": 50,
+        "warhead": "orcaap",
+        "projectile": "airtogroundmissile"
       }
     },
     {
@@ -23981,7 +25102,8 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "warhead": "dummywarhead"
       }
     },
     {
@@ -24019,7 +25141,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "gattwh"
       }
     },
     {
@@ -24057,7 +25181,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "gattwh"
       }
     },
     {
@@ -24095,7 +25221,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "proneDamage": 70,
+        "warhead": "gattwh"
       }
     },
     {
@@ -24133,7 +25261,8 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "warhead": "controller"
       }
     },
     {
@@ -24171,7 +25300,8 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "warhead": "dominatorwh"
       }
     },
     {
@@ -24186,7 +25316,7 @@
         "rof": 50,
         "range": 38400,
         "mode": "damage",
-        "speed": 5120,
+        "speed": 5200,
         "unlimited": false,
         "radius": 51200,
         "edgePercent": 50,
@@ -24209,7 +25339,13 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "rangeSpeed": true,
+        "vertical": 1,
+        "omniFire": true,
+        "cellRangefinding": true,
+        "proneDamage": 70,
+        "warhead": "blimpheeffect"
       }
     },
     {
@@ -24229,7 +25365,8 @@
         "engineer": "yengineer",
         "disguise": "init",
         "drop": "init",
-        "dropCount": 6
+        "dropCount": 6,
+        "technician": "ctech"
       }
     },
     {
@@ -24630,6 +25767,1265 @@
           ]
         }
       },
+      "replaces": "*"
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "htnk",
+        "buildTimePercent"
+      ],
+      "value": 130
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "mtnk",
+        "buildTimePercent"
+      ],
+      "value": 150
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "ttnk",
+        "buildTimePercent"
+      ],
+      "value": 120
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "ltnk",
+        "buildTimePercent"
+      ],
+      "value": 150
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:sapper",
+        "verses"
+      ],
+      "value": {
+        "none": 0,
+        "flak": 0,
+        "plate": 0,
+        "light": 100,
+        "medium": 100,
+        "heavy": 100,
+        "wood": 0,
+        "steel": 0,
+        "concrete": 0,
+        "special_1": 100,
+        "special_2": 100
+      },
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:dredlauncher",
+        "speed"
+      ],
+      "value": 4600,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:dredlaunchere",
+        "speed"
+      ],
+      "value": 4600,
+      "replaces": "*"
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "ltnk",
+        "muzzle"
+      ],
+      "value": {
+        "forward": 225,
+        "lateral": 0,
+        "height": 100
+      }
+    },
+    {
+      "op": "add",
+      "path": [
+        "units",
+        "smon"
+      ],
+      "value": {
+        "hp": 1000,
+        "cost": 1400,
+        "armor": "medium",
+        "sight": 4,
+        "speed": 1000,
+        "movement": "track",
+        "immune": false,
+        "weapons": [],
+        "thresholds": [],
+        "rateUp": 1,
+        "rateDown": 0,
+        "tags": [
+          "crusher",
+          "radproof",
+          "selfheal",
+          "bombable",
+          "chronojump"
+        ],
+        "windup": 0
+      }
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "smon"
+      ],
+      "value": {
+        "group": "vehicle",
+        "faction": "yuri",
+        "tech": -1,
+        "requires": [],
+        "turnRate": 5,
+        "size": 1,
+        "loadLimit": 1,
+        "trainable": false,
+        "veteranAbilities": [],
+        "eliteAbilities": [],
+        "secondary": "",
+        "elite": "",
+        "recycleValue": 1400,
+        "maxDebris": 3,
+        "tireLimit": 4
+      }
+    },
+    {
+      "op": "add",
+      "path": [
+        "units",
+        "utnk"
+      ],
+      "value": {
+        "hp": 400,
+        "cost": 1000,
+        "armor": "heavy",
+        "sight": 8,
+        "speed": 2356,
+        "movement": "track",
+        "immune": false,
+        "weapons": [
+          "gun:comet"
+        ],
+        "thresholds": [],
+        "rateUp": 1,
+        "rateDown": 0,
+        "tags": [
+          "tank",
+          "crusher",
+          "turret",
+          "opportunity",
+          "bombable"
+        ],
+        "windup": 0
+      }
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "utnk"
+      ],
+      "value": {
+        "group": "vehicle",
+        "faction": "soviet",
+        "tech": -1,
+        "requires": [
+          "naweap"
+        ],
+        "turnRate": 5,
+        "driveSteps": 163,
+        "muzzle": {
+          "forward": 150,
+          "lateral": 0,
+          "height": 100
+        },
+        "size": 3,
+        "loadLimit": 1,
+        "trainable": true,
+        "veteranAbilities": [
+          "stronger",
+          "firepower",
+          "sight",
+          "faster"
+        ],
+        "eliteAbilities": [
+          "self_heal",
+          "stronger",
+          "firepower",
+          "rof"
+        ],
+        "secondary": "",
+        "elite": "gun:120mme",
+        "recycleValue": 1000,
+        "maxDebris": 3
+      }
+    },
+    {
+      "op": "add",
+      "path": [
+        "units",
+        "schd"
+      ],
+      "value": {
+        "hp": 200,
+        "cost": 1000,
+        "armor": "light",
+        "sight": 7,
+        "speed": 3000,
+        "movement": "air",
+        "immune": true,
+        "weapons": [
+          "gun:blackhawkcannon"
+        ],
+        "thresholds": [],
+        "rateUp": 1,
+        "rateDown": 0,
+        "tags": [
+          "airlift",
+          "turret",
+          "deployable",
+          "deploy-to-land",
+          "bombable"
+        ],
+        "windup": 0
+      }
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "schd"
+      ],
+      "value": {
+        "group": "vehicle",
+        "faction": "soviet",
+        "tech": -1,
+        "requires": [
+          "naweap"
+        ],
+        "size": 15,
+        "loadLimit": 2,
+        "trainable": true,
+        "veteranAbilities": [
+          "stronger",
+          "firepower",
+          "sight",
+          "faster"
+        ],
+        "eliteAbilities": [
+          "self_heal",
+          "stronger",
+          "firepower",
+          "rof"
+        ],
+        "secondary": "",
+        "elite": "gun:blackhawkcannone",
+        "recycleValue": 1000,
+        "jumpjet": {
+          "height": 500,
+          "climb": 10,
+          "acceleration": 2,
+          "turnRate": 4,
+          "balloon": false,
+          "crash": 40,
+          "crashable": true
+        },
+        "hoverAttack": true,
+        "bunkerable": false,
+        "preventAttackMove": true,
+        "deathWeapon": "",
+        "deathPercent": 100,
+        "maxDebris": 3
+      }
+    },
+    {
+      "op": "remove",
+      "path": [
+        "behaviors",
+        "yuripr"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "add",
+      "path": [
+        "behaviors",
+        "tele"
+      ],
+      "value": {
+        "player": "retaliate"
+      }
+    },
+    {
+      "op": "add",
+      "path": [
+        "behaviors",
+        "caos"
+      ],
+      "value": {
+        "player": "passive"
+      }
+    },
+    {
+      "op": "add",
+      "path": [
+        "behaviors",
+        "bpln"
+      ],
+      "value": {
+        "player": "passive"
+      }
+    },
+    {
+      "op": "add",
+      "path": [
+        "behaviors",
+        "spyp"
+      ],
+      "value": {
+        "player": "passive"
+      }
+    },
+    {
+      "op": "add",
+      "path": [
+        "behaviors",
+        "schd"
+      ],
+      "value": {
+        "player": "retaliate"
+      }
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "gagap",
+        "tags"
+      ],
+      "value": [
+        "gap",
+        "bombable"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "e1",
+        "openTransportWeapon"
+      ],
+      "value": 1
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "ghost",
+        "openTransportWeapon"
+      ],
+      "value": 0
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "tany",
+        "openTransportWeapon"
+      ],
+      "value": 0
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "ccomand",
+        "openTransportWeapon"
+      ],
+      "value": 0
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "yuripr",
+        "openTransportWeapon"
+      ],
+      "value": 1
+    },
+    {
+      "op": "add",
+      "path": [
+        "weapons",
+        "gun:terrorbomb",
+        "fireInTransport"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "weapons",
+        "gun:dronejump",
+        "fireInTransport"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "weapons",
+        "gun:badteeth",
+        "fireInTransport"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "weapons",
+        "gun:goodteeth",
+        "fireInTransport"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "weapons",
+        "gun:ivanbomber",
+        "fireInTransport"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "weapons",
+        "gun:ivanbombere",
+        "fireInTransport"
+      ],
+      "value": false
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "cahosp",
+        "tags"
+      ],
+      "value": [
+        "insignificant",
+        "tech-site",
+        "bombable",
+        "psi-immune",
+        "rubble"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "products",
+        "cahosp",
+        "provides"
+      ],
+      "value": [
+        "hospital"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "cathosp",
+        "tags"
+      ],
+      "value": [
+        "insignificant",
+        "tech-site",
+        "bombable",
+        "psi-immune",
+        "rubble"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "products",
+        "cathosp",
+        "provides"
+      ],
+      "value": [
+        "hospital"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "remove",
+      "path": [
+        "products",
+        "e1",
+        "occupySlot"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "remove",
+      "path": [
+        "products",
+        "e2",
+        "occupySlot"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "gatech",
+        "abilityKey"
+      ],
+      "value": "forceshieldspecial"
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "gatech",
+        "abilityPowered"
+      ],
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "natech",
+        "abilityKey"
+      ],
+      "value": "forceshieldspecial"
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "natech",
+        "abilityPowered"
+      ],
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "naradr",
+        "abilityKey"
+      ],
+      "value": "spyplanespecial"
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "naradr",
+        "abilityPowered"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "napsis",
+        "abilityKey"
+      ],
+      "value": "psychicrevealspecial"
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "napsis",
+        "abilityPowered"
+      ],
+      "value": false
+    },
+    {
+      "op": "replace",
+      "path": [
+        "products",
+        "namisl",
+        "abilityKey"
+      ],
+      "value": "nukespecial",
+      "replaces": "*"
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "amcv",
+        "bunkerable"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "harv",
+        "bunkerable"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "sapc",
+        "bunkerable"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "v3",
+        "bunkerable"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "zep",
+        "bunkerable"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "dron",
+        "bunkerable"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "lcrf",
+        "bunkerable"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "shad",
+        "bunkerable"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "smcv",
+        "bunkerable"
+      ],
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": [
+        "products",
+        "cmin",
+        "bunkerable"
+      ],
+      "value": false
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "gapowr",
+        "tags"
+      ],
+      "value": [
+        "spyable",
+        "bombable",
+        "drainable"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "garefn",
+        "tags"
+      ],
+      "value": [
+        "refinery",
+        "spyable",
+        "bombable",
+        "drainable",
+        "resource-destination"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "napowr",
+        "tags"
+      ],
+      "value": [
+        "spyable",
+        "bombable",
+        "drainable"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "narefn",
+        "tags"
+      ],
+      "value": [
+        "refinery",
+        "spyable",
+        "bombable",
+        "drainable",
+        "resource-destination"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "nasam",
+        "tags"
+      ],
+      "value": [
+        "detector",
+        "antiair",
+        "turret",
+        "bombable",
+        "drainable"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "tesla",
+        "tags"
+      ],
+      "value": [
+        "tesla",
+        "guard",
+        "bombable",
+        "drainable",
+        "overpowerable"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "atesla",
+        "tags"
+      ],
+      "value": [
+        "prism",
+        "guard",
+        "bombable",
+        "drainable"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "gtgcan",
+        "tags"
+      ],
+      "value": [
+        "turret",
+        "bombable",
+        "drainable"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "nanrct",
+        "tags"
+      ],
+      "value": [
+        "spyable",
+        "bombable",
+        "drainable"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "naflak",
+        "tags"
+      ],
+      "value": [
+        "detector",
+        "antiair",
+        "turret",
+        "bombable",
+        "drainable"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "namisl",
+        "tags"
+      ],
+      "value": [
+        "spyable",
+        "bombable",
+        "superweapon",
+        "psi-immune",
+        "damage-self"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "polarb",
+        "tags"
+      ],
+      "value": [
+        "uncrushable",
+        "bombable",
+        "mutation-lethal"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "josh",
+        "tags"
+      ],
+      "value": [
+        "uncrushable",
+        "bombable",
+        "mutation-lethal"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "add",
+      "path": [
+        "weapons",
+        "gun:mutate-explosion"
+      ],
+      "value": {
+        "effect": "damage",
+        "damage": 10000,
+        "rof": 30,
+        "range": 25600,
+        "mode": "damage",
+        "speed": 25600,
+        "unlimited": false,
+        "radius": 128000,
+        "edgePercent": 100,
+        "verses": {
+          "none": 100,
+          "flak": 100,
+          "plate": 100,
+          "light": 0,
+          "medium": 0,
+          "heavy": 0,
+          "wood": 0,
+          "steel": 0,
+          "concrete": 0,
+          "special_1": 0,
+          "special_2": 0
+        },
+        "breach": false,
+        "air": false,
+        "ground": true,
+        "burst": 1,
+        "delay": 3,
+        "minimum": 0,
+        "homing": false,
+        "warhead": "mutateexplosion"
+      }
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:makeupkit"
+      ],
+      "value": {
+        "effect": "disguise",
+        "damage": 1,
+        "rof": 100,
+        "range": 0,
+        "mode": "damage",
+        "speed": 0,
+        "unlimited": false,
+        "radius": 0,
+        "edgePercent": 100,
+        "verses": {
+          "none": 100,
+          "flak": 100,
+          "plate": 100,
+          "light": 0,
+          "medium": 0,
+          "heavy": 0,
+          "wood": 0,
+          "steel": 0,
+          "concrete": 0,
+          "special_1": 100,
+          "special_2": 100
+        },
+        "breach": false,
+        "air": true,
+        "ground": true,
+        "burst": 1,
+        "delay": 3,
+        "minimum": 0,
+        "homing": true,
+        "fireInTransport": false,
+        "warhead": "snapshot"
+      },
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:defusekit"
+      ],
+      "value": {
+        "effect": "disarm",
+        "damage": 1,
+        "rof": 20,
+        "range": 38400,
+        "mode": "damage",
+        "speed": 0,
+        "unlimited": false,
+        "radius": 0,
+        "edgePercent": 100,
+        "verses": {
+          "none": 100,
+          "flak": 100,
+          "plate": 100,
+          "light": 100,
+          "medium": 100,
+          "heavy": 100,
+          "wood": 100,
+          "steel": 100,
+          "concrete": 100,
+          "special_1": 100,
+          "special_2": 100
+        },
+        "breach": false,
+        "air": true,
+        "ground": true,
+        "burst": 1,
+        "delay": 3,
+        "minimum": 0,
+        "homing": true,
+        "cellRangefinding": true,
+        "fireInTransport": false,
+        "warhead": "bombdisarm"
+      },
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:para",
+        "proneDamage"
+      ],
+      "value": 80,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:parae",
+        "proneDamage"
+      ],
+      "value": 80,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:20mm",
+        "proneDamage"
+      ],
+      "value": 80,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:20mme",
+        "proneDamage"
+      ],
+      "value": 80,
+      "replaces": "*"
+    },
+    {
+      "op": "remove",
+      "path": [
+        "weapons",
+        "gun:sapper",
+        "proneDamage"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:blackhawkcannone",
+        "proneDamage"
+      ],
+      "value": 80,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:crm60",
+        "proneDamage"
+      ],
+      "value": 80,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:sapper",
+        "warhead"
+      ],
+      "value": "mechanical",
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:supermindcontrol",
+        "warhead"
+      ],
+      "value": "controllerbuilding",
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:doublepistols",
+        "warhead"
+      ],
+      "value": "hollowpoint2",
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:doublepistolse",
+        "warhead"
+      ],
+      "value": "hollowpoint2",
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "units",
+        "naclon",
+        "tags"
+      ],
+      "value": [
+        "cloner",
+        "bombable",
+        "psi-immune"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:debris-large"
+      ],
+      "value": {
+        "effect": "damage",
+        "damage": 20,
+        "rof": 1,
+        "range": 0,
+        "mode": "damage",
+        "speed": 0,
+        "unlimited": false,
+        "radius": 12800,
+        "edgePercent": 50,
+        "verses": {
+          "none": 100,
+          "flak": 100,
+          "plate": 100,
+          "light": 70,
+          "medium": 70,
+          "heavy": 35,
+          "wood": 75,
+          "steel": 40,
+          "concrete": 20,
+          "special_1": 80,
+          "special_2": 100
+        },
+        "breach": true,
+        "air": false,
+        "ground": true,
+        "burst": 1,
+        "delay": 3,
+        "minimum": 0,
+        "homing": false,
+        "warhead": "he",
+        "proneDamage": 70
+      },
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "weapons",
+        "gun:debris-small"
+      ],
+      "value": {
+        "effect": "damage",
+        "damage": 10,
+        "rof": 1,
+        "range": 0,
+        "mode": "damage",
+        "speed": 0,
+        "unlimited": false,
+        "radius": 12800,
+        "edgePercent": 50,
+        "verses": {
+          "none": 100,
+          "flak": 100,
+          "plate": 100,
+          "light": 70,
+          "medium": 70,
+          "heavy": 35,
+          "wood": 75,
+          "steel": 40,
+          "concrete": 20,
+          "special_1": 80,
+          "special_2": 100
+        },
+        "breach": true,
+        "air": false,
+        "ground": true,
+        "burst": 1,
+        "delay": 3,
+        "minimum": 0,
+        "homing": false,
+        "warhead": "he",
+        "proneDamage": 70
+      },
+      "replaces": "*"
+    },
+    {
+      "op": "remove",
+      "path": [
+        "products",
+        "cahosp",
+        "minDebris"
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "products",
+        "cahosp",
+        "maxDebris"
+      ],
+      "value": 6,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "products",
+        "cathosp",
+        "maxDebris"
+      ],
+      "value": 6,
       "replaces": "*"
     }
   ]
